@@ -1,8 +1,8 @@
 import streamlit as st
-1. Create the application title
+ Create the application title
 st.title("Daily Health Checker")
 st.write("Welcome! Enter your daily habits below to check your wellness score.")
-2 & 3. Collect user information using Streamlit input widgets
+Collect user information using Streamlit input widgets
 name = st.text_input("Enter your Name:")
 age = st.number_input("Enter your Age (in years):", min_value=5, max_value=100, value=14)
 sleep = st.number_input("Hours of sleep per day:", min_value=0.0, max_value=24.0, value=8.0)
